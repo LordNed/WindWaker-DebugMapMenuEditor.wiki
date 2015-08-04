@@ -41,4 +41,4 @@ Finally, the tail end of the file is composed of a series of entries. These entr
 	0x2A - 0x01 SpawnPointId; 			// 0 indexed, which spawn within the room to load. Unsure how spawn points in actual stages are handled, maybe a RoomNumber of 0xFF?
 	0x2B - 0x01 LayerId; 				// Which layer to load. 0xFF is "Default", or no special layer, while 0-B are Layer's 0-B.
 
-This completes the Debug Map Menu (Menu1.dat) format. There are no unknown values. 
+This completes the Debug Map Menu (Menu1.dat) format. There are no unknown values. Documentation by Sage of Mirrors, tool by Lord Ned.
